@@ -1,0 +1,9 @@
+# Python stuff
+venv/
+__pycache__/
+*.pyc
+
+# Environment/OS stuff
+.DS_Store
+.env
+
